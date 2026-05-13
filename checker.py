@@ -1,4 +1,4 @@
-password = input("Enter a password to test its strength:" )
+password = input("Enter a password to test its strength: ")
 
 password_length = len(password)
 
